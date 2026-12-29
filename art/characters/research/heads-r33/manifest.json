@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "scope": "research/head-neck",
+  "reviewed_through": "R33",
+  "identity_approved": false,
+  "integrated_in_game": false,
+  "blender_tested": "4.3.2",
+  "models": [
+    {
+      "character": "male",
+      "revision": "R30-M23W",
+      "path": "M23W.blend",
+      "bytes": 3058028,
+      "sha256": "323a92abef7c503afc8a2df9e34e4d825e900ae009bfd19ab4126a402db990f7",
+      "source_scene_sha256": "eb3409297745676eb15bb5749f9ada0dc2d572df2dcd25c77beff33ed670033b",
+      "head_object": "01 | M23W conservative single editable head-neck",
+      "control_vertices": 49751,
+      "evaluated_vertices": 49751,
+      "evaluated_polygons": 49640,
+      "head_shape_keys": 2,
+      "evaluated_coordinates_sha256": "afb6e58843fb150c5001c6fd6a487041e52c94bd12950d95f56b3e2807aeecc8",
+      "evaluated_loop_indices_sha256": "4fed11a2c421e2f62e12c64454bbbab92996819e015bcb743cc4b2bd0d11c7be"
+    },
+    {
+      "character": "yue-hua-qing",
+      "revision": "R25-J3",
+      "path": "J3.blend",
+      "bytes": 1688030,
+      "sha256": "710a807113c9a3532902734ea17c043af57286a7a3dcff4c8ae37c86986ae945",
+      "source_scene_sha256": "7638d35fecf39beca44ee7fae5399fb3bd4257a4a0f596df016ba40a4aee5080",
+      "head_object": "YHQ / HEAD and NECK",
+      "control_vertices": 12577,
+      "evaluated_vertices": 50412,
+      "evaluated_polygons": 50410,
+      "head_shape_keys": 21,
+      "evaluated_coordinates_sha256": "2ba1b3ddfbecb738c5b8af093dd446f4b71ae0f6a7158ef0be55f1cad3e87da1",
+      "evaluated_loop_indices_sha256": "71beb305ac2648cdb5050d2fe90d5b26433b55a4e0daf0b63bbe2916f3ab53de"
+    }
+  ]
+}
